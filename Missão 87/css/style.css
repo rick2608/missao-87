@@ -1,0 +1,66 @@
+.texto-importante{
+
+    color: red;
+    font-weight: bold;
+
+}
+
+.botao{
+
+    cursor: pointer;
+
+}
+
+.grande{
+
+    font-size: 25px;
+    padding: 15px 30px;
+    background-color: green;
+    
+}
+
+.grande:hover{
+
+    background-color: blueviolet;
+
+}
+
+.pequeno{
+
+    padding: 5px 10px;
+    font-size: 12px;
+    background-color: red;
+
+}
+
+.pequeno:hover{
+
+    background-color: rgb(94, 7, 255);
+
+}
+
+.ativo{
+
+    border: 2px solid black;
+
+}
+
+.centro{
+
+    margin: auto;
+    margin-right: auto;
+    width: 50%;
+
+}
+
+.centro2{
+
+    display: grid;
+    place-items: center;
+    height: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    background-color: blueviolet;
+
+}
